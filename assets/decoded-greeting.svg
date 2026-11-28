@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84" role="img" aria-labelledby="t d">
+  <title id="t">Hi, I'm Eduardo Kevin (oeduardokvn)</title>
+  <desc id="d">Animated introduction: CRM Solutions Developer, AI agents and business automation, founder of FestCore CRM, based in Brazil and open to remote work.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="glow" x="-5%" y="-30%" width="110%" height="160%">
+      <feGaussianBlur stdDeviation="0.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="type0"><rect x="312" y="12" height="52" width="0">
+      <animate attributeName="width" values="0;0;319;319;0;0" keyTimes="0;0.00000;0.07500;0.19875;0.19900;1" dur="40.0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="dec0"><rect x="312" y="12" height="52" width="0">
+      <animate attributeName="width" values="0;0;319;319;0;0" keyTimes="0;0.01125;0.08625;0.19875;0.19900;1" dur="40.0s" repeatCount="indefinite"/></rect></clipPath>
+    <mask id="mask0" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="84">
+      <rect width="900" height="84" fill="white"/>
+      <rect x="312" y="12" height="52" width="0" fill="black">
+        <animate attributeName="width" values="0;0;319;319;0;0" keyTimes="0;0.01125;0.08625;0.19875;0.19900;1" dur="40.0s" repeatCount="indefinite"/></rect></mask>
+    <clipPath id="type1"><rect x="298" y="12" height="52" width="0">
+      <animate attributeName="width" values="0;0;349;349;0;0" keyTimes="0;0.20000;0.27500;0.39875;0.39900;1" dur="40.0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="dec1"><rect x="298" y="12" height="52" width="0">
+      <animate attributeName="width" values="0;0;349;349;0;0" keyTimes="0;0.21125;0.28625;0.39875;0.39900;1" dur="40.0s" repeatCount="indefinite"/></rect></clipPath>
+    <mask id="mask1" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="84">
+      <rect width="900" height="84" fill="white"/>
+      <rect x="298" y="12" height="52" width="0" fill="black">
+        <animate attributeName="width" values="0;0;349;349;0;0" keyTimes="0;0.21125;0.28625;0.39875;0.39900;1" dur="40.0s" repeatCount="indefinite"/></rect></mask>
+    <clipPath id="type2"><rect x="238" y="12" height="52" width="0">
+      <animate attributeName="width" values="0;0;469;469;0;0" keyTimes="0;0.40000;0.47500;0.59875;0.59900;1" dur="40.0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="dec2"><rect x="238" y="12" height="52" width="0">
+      <animate attributeName="width" values="0;0;469;469;0;0" keyTimes="0;0.41125;0.48625;0.59875;0.59900;1" dur="40.0s" repeatCount="indefinite"/></rect></clipPath>
+    <mask id="mask2" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="84">
+      <rect width="900" height="84" fill="white"/>
+      <rect x="238" y="12" height="52" width="0" fill="black">
+        <animate attributeName="width" values="0;0;469;469;0;0" keyTimes="0;0.41125;0.48625;0.59875;0.59900;1" dur="40.0s" repeatCount="indefinite"/></rect></mask>
+    <clipPath id="type3"><rect x="298" y="12" height="52" width="0">
+      <animate attributeName="width" values="0;0;349;349;0;0" keyTimes="0;0.60000;0.67500;0.79875;0.79900;1" dur="40.0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="dec3"><rect x="298" y="12" height="52" width="0">
+      <animate attributeName="width" values="0;0;349;349;0;0" keyTimes="0;0.61125;0.68625;0.79875;0.79900;1" dur="40.0s" repeatCount="indefinite"/></rect></clipPath>
+    <mask id="mask3" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="84">
+      <rect width="900" height="84" fill="white"/>
+      <rect x="298" y="12" height="52" width="0" fill="black">
+        <animate attributeName="width" values="0;0;349;349;0;0" keyTimes="0;0.61125;0.68625;0.79875;0.79900;1" dur="40.0s" repeatCount="indefinite"/></rect></mask>
+    <clipPath id="type4"><rect x="222" y="12" height="52" width="0">
+      <animate attributeName="width" values="0;0;499;499;0;0" keyTimes="0;0.80000;0.87500;0.99875;0.99900;1" dur="40.0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="dec4"><rect x="222" y="12" height="52" width="0">
+      <animate attributeName="width" values="0;0;499;499;0;0" keyTimes="0;0.81125;0.88625;0.99875;0.99900;1" dur="40.0s" repeatCount="indefinite"/></rect></clipPath>
+    <mask id="mask4" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="84">
+      <rect width="900" height="84" fill="white"/>
+      <rect x="222" y="12" height="52" width="0" fill="black">
+        <animate attributeName="width" values="0;0;499;499;0;0" keyTimes="0;0.81125;0.88625;0.99875;0.99900;1" dur="40.0s" repeatCount="indefinite"/></rect></mask>
+  </defs>
+  <rect x="10" y="8" width="880" height="68" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <rect x="10" y="74" width="880" height="2" rx="1" fill="url(#edge)" opacity=".85"/>
+  <circle cx="34" cy="42" r="4" fill="#2dd4bf"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="870" y="47" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#6e7681">~/oeduardokvn</text>
+  <g font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="24" font-weight="600" letter-spacing="0.6" filter="url(#glow)">
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.00000;0.00003;0.19875;0.19878;1" calcMode="discrete" dur="40.0s" repeatCount="indefinite"/>
+    <g clip-path="url(#type0)" mask="url(#mask0)" fill="#52525b"><text x="312" y="47" opacity="1">0}5L-_WE[3H-C^&gt;/76_#/<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text><text x="312" y="47" opacity="0">F7-WG]?KKH-GH5-?&gt;FY{&amp;<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text><text x="312" y="47" opacity="0">6}E]G@FWN+[HGK*3[FP_G<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text></g>
+    <g clip-path="url(#dec0)"><text x="312" y="47" fill="#f4f4f5">Hi, I'm Eduardo Kevin</text></g>
+    <text x="272" y="47" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">👋
+      <animate attributeName="y" values="47;42;47" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></text>
+    <rect x="312" y="22" width="3" height="30" rx="1.5" fill="#2dd4bf">
+      <animate attributeName="x" values="312;312;631;631" keyTimes="0;0.00000;0.07500;1" dur="40.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.2;1" dur="0.9s" repeatCount="indefinite"/></rect>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.20000;0.20002;0.39875;0.39877;1" calcMode="discrete" dur="40.0s" repeatCount="indefinite"/>
+    <g clip-path="url(#type1)" mask="url(#mask1)" fill="#52525b"><text x="298" y="47" opacity="1">-J^BNE7T09H93@#U+OT#/G@<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text><text x="298" y="47" opacity="0">DB1Q8&amp;I_]C6=S1}B6&gt;M_SFG<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text><text x="298" y="47" opacity="0">UW01O2IBHV9_X/%AOM_-QO@<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text></g>
+    <g clip-path="url(#dec1)"><text x="298" y="47" fill="#f4f4f5">CRM Solutions Developer</text></g>
+    <text x="258" y="47" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">💼
+      <animate attributeName="y" values="47;42;47" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></text>
+    <rect x="298" y="22" width="3" height="30" rx="1.5" fill="#2dd4bf">
+      <animate attributeName="x" values="298;298;647;647" keyTimes="0;0.20000;0.27500;1" dur="40.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.2;1" dur="0.9s" repeatCount="indefinite"/></rect>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.40000;0.40003;0.59875;0.59878;1" calcMode="discrete" dur="40.0s" repeatCount="indefinite"/>
+    <g clip-path="url(#type2)" mask="url(#mask2)" fill="#52525b"><text x="238" y="47" opacity="1">LGNW8&amp;P4M2&lt;92=J]B-^T&amp;{R#55ZB/=8<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text><text x="238" y="47" opacity="0">5F%{W7ZF%P62N4?}/+}?M?!BXH+$&amp;!}<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text><text x="238" y="47" opacity="0">6E3JG0{OYCJLNR-9ZTZNVF5555[AK5-<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text></g>
+    <g clip-path="url(#dec2)"><text x="238" y="47" fill="#f4f4f5">AI agents &amp; business automation</text></g>
+    <text x="198" y="47" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">🤖
+      <animate attributeName="y" values="47;42;47" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></text>
+    <rect x="238" y="22" width="3" height="30" rx="1.5" fill="#2dd4bf">
+      <animate attributeName="x" values="238;238;707;707" keyTimes="0;0.40000;0.47500;1" dur="40.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.2;1" dur="0.9s" repeatCount="indefinite"/></rect>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.60000;0.60003;0.79875;0.79878;1" calcMode="discrete" dur="40.0s" repeatCount="indefinite"/>
+    <g clip-path="url(#type3)" mask="url(#mask3)" fill="#52525b"><text x="298" y="47" opacity="1">*_^8=]1I-[!G}E[3J&lt;_Z^J4<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text><text x="298" y="47" opacity="0">}K$2I3A]]YB9AA@/}[R1R$A<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text><text x="298" y="47" opacity="0">XO=D&lt;^D3}OE&lt;SD@LZ/OY$D3<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text></g>
+    <g clip-path="url(#dec3)"><text x="298" y="47" fill="#f4f4f5">Founder of FestCore CRM</text></g>
+    <text x="258" y="47" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">🚀
+      <animate attributeName="y" values="47;42;47" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></text>
+    <rect x="298" y="22" width="3" height="30" rx="1.5" fill="#2dd4bf">
+      <animate attributeName="x" values="298;298;647;647" keyTimes="0;0.60000;0.67500;1" dur="40.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.2;1" dur="0.9s" repeatCount="indefinite"/></rect>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.80000;0.80002;0.99875;0.99877;1" calcMode="discrete" dur="40.0s" repeatCount="indefinite"/>
+    <g clip-path="url(#type4)" mask="url(#mask4)" fill="#52525b"><text x="222" y="47" opacity="1">=2T?EETC1K?JVUSY*V#W5RV?*DB2Q&lt;&lt;U%<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text><text x="222" y="47" opacity="0">A$*OI28VQ23/?[?A*1^AJJX!AL2VL/XM]<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text><text x="222" y="47" opacity="0">4UPS*A+7UK1/VQ595R/Q=={&lt;}H9VL}JWI<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;0.666" calcMode="discrete" dur="0.48s" repeatCount="indefinite"/></text></g>
+    <g clip-path="url(#dec4)"><text x="222" y="47" fill="#f4f4f5">aka oeduardokvn · Brazil · remote</text></g>
+    <text x="182" y="47" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">🌎
+      <animate attributeName="y" values="47;42;47" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></text>
+    <rect x="222" y="22" width="3" height="30" rx="1.5" fill="#2dd4bf">
+      <animate attributeName="x" values="222;222;721;721" keyTimes="0;0.80000;0.87500;1" dur="40.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.2;1" dur="0.9s" repeatCount="indefinite"/></rect>
+  </g>
+  </g>
+</svg>
